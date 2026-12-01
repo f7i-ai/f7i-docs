@@ -20,6 +20,9 @@ If the LED is solid **green** or **orange** LED is flashing slowly, please check
 For any other LED sequence please contact [Tim @ Factory AI](mailto:tim+support@f7i.ai).
 :::
 
+## A gateway can't reach the sensor server
+If your site uses the Factory AI Installer app, check the network with the app's **Network** tab. It shows whether the network lets the gateway's traffic out. See [How do I check the network before mounting a gateway?](./installer-app.md#how-do-i-check-the-network-before-mounting-a-gateway)
+
 ## A modem is offline
 There are two types of modems, the portable Telstra 4GX modem and the high-temperature modem (located in the oven hall and mounted externally to the enclosure.)
 

@@ -4,6 +4,10 @@ sidebar_position: 5
 
 # Sensor & Gateway Installation Procedure
 
+:::info Which app does your site use?
+This procedure is for sites that use the SKF Axios app. If your site uses the Factory AI Installer app, follow [Install sensors with the Factory AI Installer app](./installer-app.md) instead.
+:::
+
 # Standard Operating Procedure: Sensor & Gateway Installation
 
 **Document ID:** SOP-HW-002
