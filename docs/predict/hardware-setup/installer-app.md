@@ -34,14 +34,16 @@ Where to place a sensor and how to glue it on is the same for both. It is in the
 
 1. Open the app and go to the **Devices** tab. It asks you to sign in first, so every scan is recorded against a person.
 2. Type your email and password.
-3. Tap **Sign in**. It takes about 3 seconds. iOS can fill in a saved password.
+3. Tap **Sign in**. It takes a few seconds. iOS can fill in a saved password.
+4. **More than one workspace?** The app shows **Choose a workspace** and says "Your email and password work in more than one workspace. Pick one to start." Tap the workspace for this site.
 
 If something goes wrong:
 
 - **Forgot your password?** Tap **Forgot password?**. The app tells you to reset it on the Factory AI website, then sign in in the app.
-- **"Set a new password on the Factory AI website first, then sign in here."** You are using the password from your invite. Set your own password on the website, then sign in again.
-- **"Too many tries. Wait a few minutes."** Wait, then try again.
-- **"Couldn't reach the sign-in service. Check your connection and try again."** You have no signal. Move to where you have signal.
+- **"That email and password didn't work. If your company uses single sign-on, the app can't sign you in yet."** Check your email and password. If you sign in to Factory AI with your company's single sign-on, you can't use the app yet.
+- **"You're still on the temporary password from your invite. Set your own password on the Factory AI web site first, then sign in here."** Set your own password on the website, then sign in again.
+- **"Too many tries. Try again in N minutes."** Wait that long, then try again.
+- **"Couldn't reach Factory AI sign-in. Check your connection and try again."** You have no signal. Move to where you have signal.
 
 You stay signed in after you close the app, with or without signal. To sign out, tap **Sign out** on the site list, or in the **•••** menu once a site is chosen.
 
@@ -77,13 +79,14 @@ Factory AI sets up each gateway's network connection for you, remotely.
 | "… refused the connection. The host is reachable, but nothing is listening on that port." | Something answered, but not the server. | Contact Factory AI. |
 | "No answer from iot.xube.io port 8883 … A firewall may be blocking it, or the host is down." | Most likely a firewall. | Ask the site's IT team to allow outbound TCP to iot.xube.io on port 8883. Then check again. |
 | "Couldn't find iot.xube.io. Check the name, or try an IP address." | The network's DNS can't look up the name. | Try **DNS lookup (nslookup)** below, and ask the site's IT team. |
+| "Couldn't connect to iot.xube.io port 8883 …: (reason)" | Something else stopped the connection. The reason is at the end. | Ask the site's IT team, or contact Factory AI. |
 
 <!-- screenshot: the Network tab, with This network and the Tools list -->
 
 ### What else is on the Network tab?
 
 - **This network:** the connection type, IP address, subnet mask, gateway and DNS servers. Here "gateway" means the network's router, not a Factory AI gateway. Long-press a value to copy it. It refreshes when the phone changes network.
-- **Ping gateway:** pings the network's router in one tap.
+- **Ping gateway:** opens **Ping** with the network's router already filled in. Tap **Start ping**.
 - **Ping:** any host name or IP address, 4 times, 10 times or nonstop.
 - **DNS lookup (nslookup):** starts on iot.xube.io and asks the network's own DNS server. You can type another server, for example `1.1.1.1`. An IP address gets a reverse lookup.
 - **Port check (nc):** the same check as above, for any host and port. It tells you if the port is open, refused (the host is up, but nothing is listening) or timed out (likely a firewall).
@@ -135,6 +138,8 @@ The asset list has one row for each planned sensor. Each row has a number, writt
 1. **Type the number on the sensor.** The number pad comes up by itself for a sensor that isn't on a row yet. When the number can only mean one row, it saves straight away. When other numbers start with it (15 could still become 150), it saves after a short pause. A number that isn't on the list says so, for example "No 15 on the asset list."
 2. **Or tap Choose from asset list** and pick the row. You can search by number, area, asset or position. Picking a free row saves straight away.
 3. **Check the banner.** It reads like **Saved: 29 → Motor 29**, with **Undo** and **Scan next sensor**.
+
+The row saves by itself, with no **Save** button. If you then type a **Description** or change **Installed**, a **Save** button shows. Tap it to save those too. If saving the row fails, **Save** shows so you can try again.
 
 <!-- screenshot: the saved banner, "Saved: 29 → Motor 29" with Undo and Scan next sensor -->
 
@@ -246,8 +251,8 @@ This only changes the phone's record, not Factory AI. If the sensor was already 
 
 ### How do I delete scans?
 
-- **One scan:** swipe it left and tap **Remove**, or tap **Delete this device** on its screen.
-- **The whole site:** tap the **•••** menu, then **Delete this site's scans**.
+- **One scan:** swipe it left and tap **Remove**, or tap **Delete this device** on its screen. The app asks you to confirm: tap **Delete**.
+- **The whole site:** tap the **•••** menu, then **Delete this site's scans**. The app asks you to confirm: tap **Delete N scans**.
 
 Deleting only takes scans off this phone. Anything in Factory AI stays.
 
