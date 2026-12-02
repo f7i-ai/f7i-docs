@@ -48,7 +48,7 @@ Predict leverages advanced analytics, machine learning, and IoT sensor data to p
 1. **[Login to Predict](predict/getting-started/login)** - Access your account using our secure authentication system
 2. **[Setup Passkeys](predict/getting-started/login#setting-up-passkeys-biometric-authentication)** - Enable fast, secure biometric authentication
 3. **[Dashboard Overview](predict/user-guides/dashboard)** - Navigate the main monitoring interface
-4. **[Hardware Setup](predict/hardware-setup/sensor-install-guide)** - Install and configure sensors and gateways
+4. **[Hardware Setup](./hardware-setup/overview.md)** - Install and configure sensors and gateways
 5. **[Asset Management](predict/user-guides/find-assets)** - Locate and manage your monitored assets
 6. **[Data Analysis](predict/user-guides/analyse-data)** - Interpret sensor data and predictive insights
 

@@ -1,22 +1,22 @@
 ---
-sidebar_position: 3
+sidebar_position: 5
 ---
 
 # Outdoor Modem Setup Procedure
 
-# Standard Operating Procedure: 4G Modem Setup
+**Standard Operating Procedure** for the outdoor 4G modem.
 
 **Document ID:** SOP-HW-001
-**Version:** 1.0
-**Effective Date:** June 17, 2025
-**Review Date:** December 17, 2025
+**Version:** 1.1
+**Effective Date:** 2 December 2026
+**Review Date:** 2 June 2027
 **Owner:** Factory AI
 
 ---
 
 ## Overview
 
-This procedure outlines the set up of the Outdoor 4G modems that is used to allow continuous data collection by the Factory AI sensors and gateways.
+This procedure sets up the outdoor 4G modem. The modem gives Factory AI gateways a network connection, for continuous data collection.
 
 **Estimated Time:** 15 minutes per modem and gateway
 **Frequency:** As required.
@@ -37,7 +37,7 @@ This procedure outlines the set up of the Outdoor 4G modems that is used to allo
 - [ ] Outdoor modem kit(s)
 - [ ] Hex/Allen keys (included in the kit)
 - [ ] (Optional) Cable ties
-- [ ] SKF Axios app (formerly Monitron) installed on an iPhone ([iOS app on the App Store](https://apps.apple.com/us/app/skf-axios/id1563396065)) or Android device ([Android app on Google Play](https://play.google.com/store/apps/details?id=com.skf.axios&hl=en_AU))
+- [ ] The Factory AI Installer app on an iPhone, to check the network. See [Install sensors with the Factory AI Installer app](./installer-app.md).
 
 ---
 
@@ -47,10 +47,10 @@ This procedure outlines the set up of the Outdoor 4G modems that is used to allo
 **Action:** Assemble the Outdoor 4g modem.
 
 **Details:**
-- Attach 4g attenaes
-- Attach 2.4ghz attenaes
-- Open the enclosure, plug in the PoE ethernet cable to the PoE/LAN port.
-- Close the enclosure and tigthen the gland
+- Attach the 4G antennas.
+- Attach the 2.4 GHz antennas.
+- Open the enclosure and plug the PoE Ethernet cable into the PoE/LAN port.
+- Close the enclosure and tighten the gland.
 
 ---
 
@@ -60,8 +60,8 @@ This procedure outlines the set up of the Outdoor 4G modems that is used to allo
 **Details:**
 - Mounting brackets are supplied in the kit to allow easy installation on a pole. Alternatively, use the L bracket on another surface or directly afix the 4g modem using the mounting points.
 - Find a suitable GPO (240v) to power the Outdoor 4g modem.
-- Mount the outdoor 4g modem above 2m for better coverage.
-- Ensure the outdoor 4g modem is within 20m of a gateway.
+- Mount the outdoor 4G modem more than 2 metres up, for better coverage.
+- Make sure the outdoor 4G modem is within 20 metres of a gateway.
 - Power on the gateway.
 
 **✅ Expected Result:** Outdoor 4g modems are securely mounted on a structure within range of one or more gateways.
@@ -70,29 +70,23 @@ This procedure outlines the set up of the Outdoor 4G modems that is used to allo
 
 ---
 
-### Step 3: Gateway configuration
-**Action:** Configure the gateway(s) using the SKF Axios App (formerly Monitron)
+### Step 3: Gateway connection
+**Action:** Connect the gateways to the modem's Wi-Fi.
 
 **Details:**
-1. Find the SKF Axios project link email. Clicking the link will open the SKF Axios App.
-1. Login using the Google SSO credentials provided via email
-1. Once the project is open, in the top bar, select the site
-1. In the top nav (☰ menu) select Gateways
-1. Click Add Gateway
-1. Locate the button on the side of the gateway and press it once (do not hold down). The gateway lights will change from slow flash between orange and blue, to a rapid flash.
-1. The phone will try to connect to the gateway using bluetooth. Pair the gateway to the phone by selecting it from the list.
-1. After it connects to the gateway, Amazon Monitron scans for Wi-Fi networks. Choose the **Factory-AI** WiFi SSID being broadcast by the outdoor 4g modem.
-1. The password has been securely shared with to you separately.
-1. Repeat the steps for the remaining gateways.
+1. Factory AI sets up each gateway's network connection for you, remotely. Tell Factory AI which gateways are near the modem.
+1. The modem broadcasts a Wi-Fi network called **Factory-AI**. Its password has been shared with you separately.
+1. Join the iPhone to the **Factory-AI** Wi-Fi.
+1. In the Factory AI Installer app, open the **Network** tab and tap **Check iot.xube.io:8883**. The app should say the port is open.
 
 ---
 
 ### Step 4: Final Verification
-**Action:** Verify gateways are online in the app
+**Action:** Check each gateway is connected.
 
 **Details:**
-- Gateways should appear Online in the app.
-- The gateway LED should show a solid amber light.
+- Look at each gateway's light. **Solid** means it is connected to the Factory AI backend.
+- **Flashing** means it is still connecting, or powering on or rebooting. If it keeps flashing, see [Troubleshooting](./troubleshooting.md).
 
 ---
 
@@ -101,7 +95,7 @@ This procedure outlines the set up of the Outdoor 4G modems that is used to allo
 | **Issue** | **Possible Cause** | **Action** |
 |-----------|-------------------|------------|
 | Cannot find the SSID, Can't connect to Wi-Fi | Outdoor 4g modem has been reset | Power on the gateway in the workshop, where you can open the enclosure and see the internal LEDs. Contact Factory AI for further assistance reconfiguring the 4g modem. |
-| Can't configure gateway | Gateway won't pair with device, Gateway isn't in set up mode | Remove gateway devices from your mobile device's Bluetooth settings. If the gateway lights are not flashing slowly between orange and blue, press and hold the side of the gateway for 7-10 seconds. |
+| Gateway light keeps flashing | The gateway can't connect to the Factory AI backend | Check the network with the app (**Check iot.xube.io:8883**) on the **Factory-AI** Wi-Fi. Contact Factory AI to check the gateway's network setup. |
 
 ---
 
@@ -115,6 +109,18 @@ After completing this procedure:
 
 ## Related Documents
 
+- [Hardware Setup](./overview.md): the whole journey, in order.
+- [Gateways](./gateways.md): placement, network and lights.
+- [Troubleshooting](./troubleshooting.md): common issues and fixes.
+
+---
+
+## Revision History
+
+| **Version** | **Date** | **Author** | **Changes** |
+| --- | --- | --- | --- |
+| 1.0 | 17 June 2025 | Factory AI | Initial release. |
+| 1.1 | 2 December 2026 | Factory AI | Factory AI gateways only. Factory AI sets up the gateways' connection. Network checked with the Factory AI Installer app. |
 
 ---
 

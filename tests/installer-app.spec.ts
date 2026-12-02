@@ -61,8 +61,8 @@ test('the page says Xube only in the server name the gateways need', async ({pag
   expect(text.replaceAll('iot.xube.io', '')).not.toMatch(/xube/i);
 });
 
-test('the SKF Axios procedure points Installer app sites to the new page', async ({page}) => {
+test('the installation procedure links to the app guide', async ({page}) => {
   await page.goto('/docs/predict/hardware-setup/sensor-gateway-install-sop');
-  const link = page.locator('main').getByRole('link', {name: title});
+  const link = page.locator('main').getByRole('link', {name: title}).first();
   await expect(link).toHaveAttribute('href', new RegExp(`${pagePath}$`));
 });
