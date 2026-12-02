@@ -10,13 +10,13 @@ description: The whole install of Factory AI sensors and gateways, in order, wit
 
 This is the whole install of Factory AI sensors and gateways, in the order it happens. Each step is short and links to the page with the detail.
 
-**Who does what?** Your team gives Factory AI an asset list and opens the network. Factory AI loads the list into the Factory AI Installer app and sets up the gateways' network. On site, the installer mounts the gateways, fits the sensors, records each one in the app and checks everything is connected.
+**Who does what?** Your team gives Factory AI an asset list and opens the network. Factory AI adds the list to your site, where the Factory AI Installer app shows it, and sets up the gateways' network. On site, the installer mounts the gateways, fits the sensors, records each one in the app and checks everything is connected.
 
 ## 1. What does Factory AI need before the visit?
 
 **An asset list.** List the machines you want monitored, and roughly how many sensors each one needs.
 
-Factory AI loads it into the Factory AI Installer app. Each planned sensor becomes a row, ready to pick on site. Sensors are numbered, and the number on a row normally matches the label on the sensor.
+Factory AI adds it to your site in Factory AI, and the Factory AI Installer app shows it. Each planned sensor becomes a row, ready to pick on site. Sensors are numbered, and the number on a row normally matches the label on the sensor.
 
 **More detail:** [What do I need before I start?](./sensor-gateway-install-sop.md#prerequisites)
 
@@ -50,7 +50,7 @@ Plans change, and that's fine. A drive planned for 3 sensors may only have room 
 
 1. Clean the surface and glue the sensor on.
 2. In the Factory AI Installer app, tap **Scan tag** and hold the iPhone against the sensor.
-3. Type the number on the sensor to put it on its row. The app saves it straight away.
+3. Type the number on the sensor to put it on its row. The app saves it by itself, after a short pause if other numbers start the same way.
 4. Tap **Take photo** for the sensor and the machine.
 
 There is very little typing. The number does most of the work.

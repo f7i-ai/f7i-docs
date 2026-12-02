@@ -266,7 +266,7 @@ The app doesn't show whether a gateway is connected. Use its light.
 2. Every sensor's row should say **Matched here**.
 3. Open each sensor. Below **Open in Factory AI**, look for this line:
    - **"This sensor hasn't sent a reading yet, so its page will be empty until it does."** The sensor hasn't sent data yet.
-   - **No such line:** the sensor has sent a reading. Its photos say **In Factory AI.**
+   - **No such line:** the sensor has sent a reading, as long as the list loaded with signal in step 1. Its photos say **In Factory AI.**
 
 **Expected result:** No sensor says it hasn't sent a reading yet.
 
