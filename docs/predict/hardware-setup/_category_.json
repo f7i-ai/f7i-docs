@@ -2,7 +2,7 @@
   "label": "Hardware Setup",
   "position": 3,
   "link": {
-    "type": "generated-index",
-    "description": "Hardware installation guides for sensors, gateways and modems used with Factory AI Predict. There are guides for sites using the Factory AI Installer app and for sites using the SKF Axios app."
+    "type": "doc",
+    "id": "predict/hardware-setup/overview"
   }
 }

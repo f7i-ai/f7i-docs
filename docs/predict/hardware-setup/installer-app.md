@@ -1,5 +1,5 @@
 ---
-sidebar_position: 6
+sidebar_position: 2
 sidebar_label: Factory AI Installer app
 description: How to install sensors on site with the Factory AI Installer iPhone app.
 ---
@@ -15,10 +15,10 @@ The Factory AI Installer app runs on an iPhone. On site you use it to:
 
 This page goes through it in the order you work on site.
 
-:::info Which guide do I need?
-This page is for sites that use the Factory AI Installer app. If your site uses the SKF Axios app, follow the [Sensor & Gateway Installation Procedure](./sensor-gateway-install-sop.md) instead.
+:::info Where does this page fit?
+This page is the detailed guide to the app. For the whole install in order, see [Hardware Setup](./overview.md) and the [Sensor & Gateway Installation Procedure](./sensor-gateway-install-sop.md).
 
-Where to place a sensor and how to glue it on is the same for both. It is in the [Sensor Install Guide](./sensor-install-guide.mdx).
+Where to place a sensor and how to glue it on is in the [Sensor Install Guide](./sensor-install-guide.mdx).
 :::
 
 ## What do I need before I go to site?

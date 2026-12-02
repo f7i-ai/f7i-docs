@@ -1,5 +1,5 @@
 ---
-sidebar_position: 1
+sidebar_position: 3
 ---
 import ReactPlayer from 'react-player'
 
@@ -40,32 +40,53 @@ In some cases, space constraints prevent ideal sensor placement on machines like
 ![Example 4 with a small motor and fan](img/DSC_9423%20Medium.jpeg)
 
 ## Adhesive
-We recommend using Loctite products matched to the surface and to **surface or operating temperature** at the mount point:
+We recommend Loctite products matched to the surface and to the **surface or operating temperature** at the mount point:
 
 - **Flat surfaces:** Loctite 454
 - **Slightly curved surfaces:** Loctite 3090
-- **60–100°C:** Loctite 4070 — excellent in this range (including curved or high-temperature installs within it)
-- **Exceeding 100°C:** Loctite HY 4090 — best suited for high-temperature installs; follow Henkel dual-cartridge mixing and application instructions (differs from single-part adhesives in the video below)
+- **60 to 100°C:** Loctite 4070. It works well in this range, including curved surfaces.
+- **Above 100°C:** Loctite HY 4090. It is best for high-temperature installs. It is a two-part, dual-cartridge product, so follow Henkel's mixing and application instructions. They differ from the single-part adhesives in the video below.
 
 :::note
-The install video demonstrates **single-part** adhesives (e.g. 454, 3090, 4070). **HY 4090** is a two-part product: use the supplied mixer nozzle and manufacturer directions.
+The install video shows **single-part** adhesives (for example 454, 3090 and 4070). **HY 4090** is a two-part product: use the supplied mixer nozzle and the maker's directions.
 :::
 
-## Installation Steps
+## How do I install a sensor?
 
-1. Clean surface using isopropyl wipes
-2. Dry and remove lint using the microfibre cloth
-    
+Positions are decided on site. Plans change, and that's fine: a drive planned for 3 sensors may only have room for 2, or a sensor may sit better on a bearing than on the motor. Fit it where it works, and record where it went in the app.
+
+You record each sensor with the Factory AI Installer app. For every screen of the app, see [Install sensors with the Factory AI Installer app](./installer-app.md).
+
+### Before you glue
+
+1. **Know the sensor's number and row.** Read the number on the sensor's label. Find that number on the site's asset list: the machine, and where on it the sensor goes. The number on the list normally matches the label on the sensor.
+2. **Clean the surface** using isopropyl wipes.
+3. **Dry it** and remove lint using the microfibre cloth.
+
     :::tip
-    If you are mounting multiple sensors close to each other, clean all the areas first. So you can maximise the number of sensors you apply adhesive to, before the tip dries out.
+    If you are mounting several sensors close to each other, clean all the areas first. Then you can glue more sensors before the adhesive tip dries out.
     :::
-    
-3. Verify mounting position will work (place sensor in location without adhesive)
+
+4. **Test-fit the sensor.** Hold it in place without adhesive, and check:
     1. Is there enough space?
-    2. Is there enough contact between sensor and machine? particularly for curved surfaces
-    3. Check the orientation of the sensor - x,y,z (marked on the sensor itself)
-4. Apply the **selected** Loctite (per [Adhesive](#adhesive) above) sparingly on the underside of the sensor, avoiding the metal circle in the middle (temperature sensor)—see video for single-part products; use manufacturer instructions for HY 4090.
-5. Affix sensor to the surface, holding the sensor for 15-30 seconds (depending on whether the surface is curved)
-6. **Factory AI** will verify whether the sensor can connect to the gateway
+    2. Is there enough contact between the sensor and the machine? This matters most on curved surfaces.
+    3. Which way are the X, Y and Z axes? They are marked on the sensor.
+
+### Glue it on
+
+5. **Apply the adhesive** you chose (see [Adhesive](#adhesive) above) sparingly to the underside of the sensor. Avoid the metal circle in the middle: it is the temperature sensor. The video shows single-part products. For HY 4090, follow the maker's instructions.
+6. **Hold the sensor** on the surface for 15 seconds on a flat surface, or 30 seconds on a curved one.
+
+### After fitting
+
+7. **Tap it with the app.** Tap **Scan tag** and hold the top of the iPhone against the NFC mark on the sensor.
+8. **Match it to its row.** Type the number on the sensor, or tap **Choose from asset list**. The banner reads like **Saved: 29 → Motor 29**. No row fits where it went? Tap **Not on the list** and type the area, asset and position.
+9. **Take photos.** Tap **Take photo** under **Sensor photos** (close ups of where it is fitted) and **Asset photos** (the whole machine).
+10. **Check it is connected.** You check this yourself, in the app and with the lights:
+    - **In the app:** pull the site's list down, then open the sensor. If it says **"This sensor hasn't sent a reading yet, so its page will be empty until it does."**, it hasn't sent data yet. Once that line is gone, it has.
+    - **Sensor light:** blue means it is connected to a gateway and sending data. Green means it is awake and measuring. No light means it is hibernating, which is normal.
+    - **Gateway light:** solid means it is connected to Factory AI. Blue means it is connected to a sensor that is sending data.
+
+    Not sending yet? See [Part C of the installation procedure](./sensor-gateway-install-sop.md#part-c-verification) and [Troubleshooting](./troubleshooting.md).
 
 <ReactPlayer playing muted controls url='/sensor-glue.mov' />
