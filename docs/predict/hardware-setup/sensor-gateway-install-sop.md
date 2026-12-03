@@ -231,6 +231,34 @@ The adhesive bonds instantly. Make sure the position is right before the sensor 
    Tap **Take photo** in each section.
 8. Tap **Scan next sensor** on the banner, and go to the next sensor.
 
+<div className="phones">
+
+<figure>
+
+![Tapping Scan tag, typing 29 on the number pad, and the app showing Saved: 29 to Motor 29](./img/installer-app/match-by-number.gif)
+
+<figcaption>
+
+Scan, type the number, saved.
+
+</figcaption>
+</figure>
+
+<figure>
+
+![Adding a photo of a sensor from the photo library, and the app showing it is in Factory AI](./img/installer-app/photos.gif)
+
+<figcaption>
+
+Add a photo.
+
+</figcaption>
+</figure>
+
+</div>
+
+While you hold the iPhone against the sensor, iOS shows its own scan sheet. The recording leaves that out.
+
 **Expected result:** The banner shows the sensor saved on its row. Back on the site's list, its row says **Matched here**.
 
 For every screen and message, see [Install sensors with the Factory AI Installer app](./installer-app.md).
@@ -267,6 +295,21 @@ The app doesn't show whether a gateway is connected. Use its light.
 3. Open each sensor. Below **Open in Factory AI**, look for this line:
    - **"This sensor hasn't sent a reading yet, so its page will be empty until it does."** The sensor hasn't sent data yet.
    - **No such line:** the sensor has sent a reading, as long as the list loaded with signal in step 1. Its photos say **In Factory AI.**
+
+<div className="phones">
+
+<figure>
+
+![The site's list with two more sensors, all marked Matched here](./img/installer-app/list-after.png)
+
+<figcaption>
+
+Back on the list, every sensor says **Matched here**.
+
+</figcaption>
+</figure>
+
+</div>
 
 **Expected result:** No sensor says it hasn't sent a reading yet.
 

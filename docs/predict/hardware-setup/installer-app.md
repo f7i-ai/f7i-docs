@@ -13,7 +13,7 @@ The Factory AI Installer app runs on an iPhone. On site you use it to:
 - **Put the sensor on its row** of the site's asset list in Factory AI.
 - **Take photos** of the sensor and the machine it is on.
 
-This page goes through it in the order you work on site.
+This page goes through it in the order you work on site. The pictures use a made-up site, so your sites and sensors will look different.
 
 :::info Where does this page fit?
 This page is the detailed guide to the app. For the whole install in order, see [Hardware Setup](./overview.md) and the [Sensor & Gateway Installation Procedure](./sensor-gateway-install-sop.md).
@@ -34,8 +34,34 @@ Where to place a sensor and how to glue it on is in the [Sensor Install Guide](.
 
 1. Open the app and go to the **Devices** tab. It asks you to sign in first, so every scan is recorded against a person.
 2. Type your email and password.
-3. Tap **Sign in**. It takes a few seconds. iOS can fill in a saved password.
+3. Tap **Sign in**. It takes about 10 seconds. iOS can fill in a saved password.
 4. **More than one workspace?** The app shows **Choose a workspace** and says "Your email and password work in more than one workspace. Pick one to start." Tap the workspace for this site.
+
+<div className="phones">
+
+<figure>
+
+![Signing in: typing an email and password, tapping Sign in, then choosing the site Riverside Plant](./img/installer-app/sign-in.gif)
+
+<figcaption>
+
+Sign in, then tap your site.
+
+</figcaption>
+</figure>
+
+<figure>
+
+![The Choose a workspace screen, listing Example Foods and Example Dairy](./img/installer-app/choose-workspace.png)
+
+<figcaption>
+
+Only if your login has more than one workspace.
+
+</figcaption>
+</figure>
+
+</div>
 
 If something goes wrong:
 
@@ -60,7 +86,31 @@ The app remembers the site for next time.
 - **Another workspace?** Tap **Switch workspace**. You only see it if your login has more than one workspace. It asks for your password again.
 - **"No sites yet. A site appears here once it has a sensor in Predict."** Your site isn't listed yet. Contact Factory AI.
 
-<!-- screenshot: the Your sites list after sign-in -->
+<div className="phones">
+
+<figure>
+
+![The Choose a site screen, listing Your sites with the number of sensors at each](./img/installer-app/your-sites.png)
+
+<figcaption>
+
+Your sites, with how many sensors each one has.
+
+</figcaption>
+</figure>
+
+<figure>
+
+![A site's list of sensors, each marked Matched here, with the Scan tag button below](./img/installer-app/site-list.png)
+
+<figcaption>
+
+The site's list, with **Scan tag** at the bottom.
+
+</figcaption>
+</figure>
+
+</div>
 
 ## How do I check the network before mounting a gateway?
 
@@ -81,7 +131,31 @@ Factory AI sets up each gateway's network connection for you, remotely.
 | "Couldn't find iot.xube.io. Check the name, or try an IP address." | The network's DNS can't look up the name. | Try **DNS lookup (nslookup)** below, and ask the site's IT team. |
 | "Couldn't connect to iot.xube.io port 8883 …: (reason)" | Something else stopped the connection. The reason is at the end. | Ask the site's IT team, or contact Factory AI. |
 
-<!-- screenshot: the Network tab, with This network and the Tools list -->
+<div className="phones">
+
+<figure>
+
+![The Network tab, with This network at the top and the Tools list below it](./img/installer-app/network-tab.png)
+
+<figcaption>
+
+The **Network** tab.
+
+</figcaption>
+</figure>
+
+<figure>
+
+![Tapping Check iot.xube.io:8883 on the Network tab, and the answer that the port is open](./img/installer-app/check-network.gif)
+
+<figcaption>
+
+Tap the check, then read the result.
+
+</figcaption>
+</figure>
+
+</div>
 
 ### What else is on the Network tab?
 
@@ -141,7 +215,44 @@ The asset list has one row for each planned sensor. Each row has a number, writt
 
 The row saves by itself, with no **Save** button. If you then type a **Description** or change **Installed**, a **Save** button shows. Tap it to save those too. If saving the row fails, **Save** shows so you can try again.
 
-<!-- screenshot: the saved banner, "Saved: 29 → Motor 29" with Undo and Scan next sensor -->
+<div className="phones">
+
+<figure>
+
+![Tapping Scan tag, typing 29 on the number pad, and the app showing Saved: 29 to Motor 29](./img/installer-app/match-by-number.gif)
+
+<figcaption>
+
+Scan, type the number, saved.
+
+</figcaption>
+</figure>
+
+<figure>
+
+![Tapping Choose from asset list, picking Gearbox 30 and the app saving it](./img/installer-app/choose-from-list.gif)
+
+<figcaption>
+
+Or pick it from the asset list.
+
+</figcaption>
+</figure>
+
+<figure>
+
+![A sensor saved on its row: the banner Saved: 29 to Motor 29, with Undo and Scan next sensor](./img/installer-app/saved-banner.png)
+
+<figcaption>
+
+Saved, with **Undo** and **Scan next sensor**.
+
+</figcaption>
+</figure>
+
+</div>
+
+While you hold the iPhone against the sensor, iOS shows its own scan sheet. The recording leaves that out.
 
 ### How do I replace a sensor that is already on a row?
 
@@ -153,7 +264,20 @@ In the asset list, a row that already has a sensor is under **Has a sensor**. It
 
 Tapped it by mistake? Tap **Undo** on the banner. The old sensor goes back on the row.
 
-<!-- screenshot: the Replace sensor …ABCD button on a sensor's screen -->
+<div className="phones">
+
+<figure>
+
+![Typing the number of a sensor already in use, tapping Replace sensor, then tapping Undo](./img/installer-app/replace-sensor.gif)
+
+<figcaption>
+
+Replace a sensor, then undo it.
+
+</figcaption>
+</figure>
+
+</div>
 
 ### What if the sensor isn't on the list?
 
@@ -198,6 +322,32 @@ Tap **Take photo** or **Add from library** (up to 10 at a time). Each section sh
 | **Uploaded. Appears in Factory AI once the sensor sends its first reading.** | Waiting for the sensor's first reading. |
 | **In Factory AI.** | Done. |
 
+<div className="phones">
+
+<figure>
+
+![Adding a photo of a sensor from the photo library, and the app showing it is in Factory AI](./img/installer-app/photos.gif)
+
+<figcaption>
+
+Add a photo.
+
+</figcaption>
+</figure>
+
+<figure>
+
+![The Sensor photos section with one photo, marked In Factory AI](./img/installer-app/photos-done.png)
+
+<figcaption>
+
+The photo is in Factory AI.
+
+</figcaption>
+</figure>
+
+</div>
+
 To delete a photo, long-press it, or open it and tap the bin. A photo already in Factory AI comes off the sensor (or off every sensor of the asset). A photo not sent yet comes off the phone.
 
 **Open in Factory AI**, below the photos, opens the sensor's page on the web. Until the sensor sends its first reading, the app warns that the page will be empty.
@@ -216,6 +366,21 @@ Back on the site's list, scans are grouped as Sensors, Gateways and Unsorted. Ea
 | Not checked | The site's list hasn't loaded yet (no signal). |
 | No device ID on tag | Nothing to match it by. |
 | Gateway | Gateways aren't matched. |
+
+<div className="phones">
+
+<figure>
+
+![The site's list with two more sensors, all marked Matched here](./img/installer-app/list-after.png)
+
+<figcaption>
+
+Back on the list, every sensor says **Matched here**.
+
+</figcaption>
+</figure>
+
+</div>
 
 The list also shows sensors other people put on rows at the site. Pull the list down to check Factory AI again. Search finds a name, ID, area or asset.
 
@@ -263,4 +428,17 @@ Deleting only takes scans off this phone. Anything in Factory AI stays.
 
 Files are named like `devices-huntingwood-20261128-2122.csv`. The export includes each scan's name, device ID, UID, notes, when it was first and last scanned, who scanned it, the workspace, the site and its type.
 
-<!-- screenshot: the ••• menu showing Switch site, Scan history, Export CSV and Export JSON -->
+<div className="phones">
+
+<figure>
+
+![The menu open, with Switch site, Sign out, Scan history, Export CSV and Export JSON](./img/installer-app/menu.png)
+
+<figcaption>
+
+The **•••** menu.
+
+</figcaption>
+</figure>
+
+</div>
