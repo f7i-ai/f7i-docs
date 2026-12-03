@@ -55,6 +55,21 @@ Plans change, and that's fine. A drive planned for 3 sensors may only have room 
 
 There is very little typing. The number does most of the work.
 
+<div className="phones">
+
+<figure>
+
+![Tapping Scan tag, typing 29 on the number pad, and the app showing Saved: 29 to Motor 29](./img/installer-app/match-by-number.gif)
+
+<figcaption>
+
+Scan, type the number, saved.
+
+</figcaption>
+</figure>
+
+</div>
+
 **More detail:** [Part B: Install each sensor](./sensor-gateway-install-sop.md#part-b-sensors) and [Install sensors with the Factory AI Installer app](./installer-app.md)
 
 ## 6. How do I know everything is connected?

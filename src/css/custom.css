@@ -28,3 +28,30 @@
   --ifm-color-primary-lightest: #4fddbf;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
+
+/* Pictures of the Factory AI Installer app, side by side where there is room. */
+.phones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin: 1.25rem 0 1.5rem;
+}
+.phones figure {
+  margin: 0;
+  width: 240px;
+  max-width: 100%;
+}
+.phones figure p {
+  margin: 0;
+}
+.phones img {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 22px;
+}
+.phones figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--ifm-color-emphasis-700);
+}
