@@ -1,29 +1,49 @@
 ---
-sidebar_position: 2
+sidebar_position: 7
+description: The Dashboard gives managers and engineers a one-page summary of machine health, alerts and the value Predict has delivered.
 ---
 
 # Dashboard
 
-## Overview
-The Dashboard is designed to provide engineers, maintenance and management teams with a comprehensive summary of the asset health at their site(s).
+## What is the Dashboard for?
 
-![Dashboard](static/dashboard-updated.png)
+The Dashboard is the summary page. Use it for a weekly review or a management report.
 
-## Key Features
-### 1. Metrics Display
-**Description:** View essential metrics such as downtime avoided and ROI for different sites. Track the roll out of enhanced assets across the site.
+For the daily check, use **Status** instead. See [Check Status and respond to alerts](resolving-issues).
 
-### 2. Issue Tracking
-**Description:** Keep track of events in the maintenance process. View a summary of the on-going issues as well as past events.
+Click **Dashboard** in the menu. The page is headed "Overview".
 
-### 3. Failure causes
-**Description:** A summary of the different causes of failure
+## What do the tiles show?
 
-## User Tips
-**Support**: For any issues or questions, contact the Factory AI team in the top right.
+Each tile answers one question. Your Dashboard may show a different set.
 
-**Feedback**: Have a suggestion or feedback? We want to hear from you. Use the support function in the top right of the app.
+| Tile | The question it answers |
+| --- | --- |
+| **Assets at Risk** | How many machines need attention? |
+| **Open Alerts** | How many alerts have not been closed out yet? |
+| **Open Notifications** | How many notifications are still open? |
+| **Sensor Health** | What share of sensors are sending readings? |
+| **Inactive Sensors** | How many sensors have stopped sending readings? |
+| **Enhanced Machines** | How many machines are being monitored? |
+| **Catches This Quarter** | How many problems were found early this quarter? |
+| **Predictive Maintenance Events Resolved** | How many alerts have been closed out with an answer? |
+| **Downtime Avoided** | How many hours of downtime were avoided? |
+| **ROI** | What is the return on the money spent? |
+| **Failure Mode Summary** | What kinds of failure keep turning up? |
+| **Failure Cause Summary** | Why are they happening? |
 
-### Troubleshooting
-If the dashboard is not updating, check your network connection and try refreshing the page.
-If the error still occurs, try clearing the browser cache and logging back in again.
+Several of these tiles are built from the answers your team gives when they resolve an alert. If people fill in **Downtime avoided** and **Saving** each time, the Dashboard tells a true story. See [How do I close an alert?](resolving-issues#how-do-i-close-an-alert)
+
+**Open Alerts** on the Dashboard and **Active Alerts** on Status count different things. Open Alerts counts alerts that have not been closed out. Active Alerts counts sensors that are in alarm or warning right now.
+
+## Can I change what is on it?
+
+Yes.
+
+- Click **Add widget** to add a tile.
+- Or try asking the agent in the message box to build one for you.
+- Click **Reset** to go back to the standard layout.
+
+If a number looks wrong, refresh the page first. If it still looks wrong, email [support@f7i.ai](mailto:support@f7i.ai) and tell us which tile.
+
+Next: [Manage users](user-management).
