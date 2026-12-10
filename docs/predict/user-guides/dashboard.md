@@ -41,7 +41,7 @@ Several of these tiles are built from the answers your team gives when they reso
 Yes.
 
 - Click **Add widget** to add a tile.
-- Or try asking the agent in the message box to build one for you.
+- Or try asking Mayvn in the message box to build one for you.
 - Click **Reset** to go back to the standard layout.
 
 If a number looks wrong, refresh the page first. If it still looks wrong, email [support@f7i.ai](mailto:support@f7i.ai) and tell us which tile.

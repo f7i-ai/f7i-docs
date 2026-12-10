@@ -43,7 +43,7 @@ Use the date box above the charts.
 
 Readings start from the day the sensor was installed.
 
-You can also ask the agent. Try asking:
+You can also ask Mayvn. Try asking:
 
 - "What has changed on Mixer 2 gearbox over the last 30 days?"
 - "When did the vibration on Mixer 2 gearbox start to rise?"

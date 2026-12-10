@@ -66,7 +66,7 @@ Work through these steps in order.
 
 1. **Open it.** On **Status**, find the machine under **Active Alerts** and open it. The small chart on the alert shows the recent trend.
 2. **Read the charts.** Did vibration or temperature climb slowly, or jump? Is it still high, or has it come back down? See [Read the charts](analyse-data).
-3. **Ask the agent.** Open the machine, then click the sensor in the **Sensors** list. If the machine fills the whole page, click the small icon next to the microphone in the message box to show the ready-made questions. **Show the chat** at the top right of the panel does the same. When a sensor is in warning or alarm, a **Review** button also shows there. It asks the agent to investigate. You can also type your own question, for example "What changed on Mixer 2 gearbox, and how urgent is it?"
+3. **Ask Mayvn.** Open the machine, then click the sensor in the **Sensors** list. If the machine fills the whole page, click the small icon next to the microphone in the message box to show the ready-made questions. **Show the chat** at the top right of the panel does the same. When a sensor is in warning or alarm, a **Review** button also shows there. It asks Mayvn to investigate. You can also type your own question, for example "What changed on Mixer 2 gearbox, and how urgent is it?"
 4. **Check the machine while it is running.** Listen for new noise. Look for leaks, loose guards, heat or movement. Compare it with a similar machine nearby. Keep clear of moving parts.
 5. **Decide.** Keep watching, plan a repair, or act now.
 6. **Tell the app what you found.** See the next section.

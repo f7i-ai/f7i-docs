@@ -19,7 +19,7 @@ const guides: {slug: string; title: string; headings: string[]}[] = [
       'How do I check my machines?',
       'How do I open a machine?',
       'How do I read the charts?',
-      'How do I ask the agent?',
+      'How do I ask Mayvn?',
       'What do I do when an alert arrives?',
       'What if a gateway goes offline?',
       'Where do I get help?',
@@ -53,12 +53,12 @@ const guides: {slug: string; title: string; headings: string[]}[] = [
       'What do the two charts show?',
       'What should I look for?',
       'How do I change the dates?',
-      'Can the agent read the chart for me?',
+      'Can Mayvn read the chart for me?',
     ],
   },
   {
     slug: 'factory-chat',
-    title: 'Ask the agent',
+    title: 'Ask Mayvn',
     headings: [
       'Where do I ask?',
       'What can I ask?',
