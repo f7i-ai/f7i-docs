@@ -1,32 +1,68 @@
 ---
-sidebar_position: 11
+sidebar_position: 8
+description: For administrators. Add people to Factory AI, choose their role and sites, manage pending invitations and remove users.
 ---
-# User Management
+
+# Manage users
+
 :::info
-This is for Factory AI Administrators only
+This page is for Factory AI administrators. If you are not an admin, ask one at your company to add people for you.
 :::
 
-## Managing Users
-Admins can invite, remove and manage the roles of users that have access to Factory AI.
+## Where do I manage users?
 
-1. You can navigate to the user page, by clicking the top right avatar icon (your initials), clicking Settings. 
-1. Then in the middle of the page selecting the user tab.
+1. Click your name at the bottom of the menu.
+2. Click **Settings**.
+3. Click **Users**.
 
-![Managing Users](static/manage-users.png)
+The page lists everyone who has access, with their role and their sites. Below that is **Pending invitations**.
 
+## How do I add a user?
 
-## Adding Users
-To add a user: 
-1. Click the "Add User" button.
-1. Fill in all the fields
-    1. At least one site must be selected.
-1. Click add user.
-1. The user will receive an email invitation with a link to set up their account. The invitation walks them through verifying their email, setting a password, and optionally adding a passkey — see [Accepting Your Invitation](/docs/predict/getting-started/accept-invite) for the user's view of the flow.
-:::tip
-Invitations expire if not accepted within the configured window. If a user's invite has expired, you'll need to send a new one from the user list.
+1. Click **Add user**.
+2. Fill in the form.
+3. Click **Add user**.
+
+| Field | What to enter |
+| --- | --- |
+| **Select role** | What the person is allowed to do. See the roles below. |
+| **Email** | Their work email. The invitation goes here. |
+| **First Name** and **Last Name** | Their name. |
+| **Select sites** | Tick every site they should see. Pick at least one. |
+
+The person gets an email invitation with a link to set up their account. Point them to [Accepting your invitation](../getting-started/accept-invite) if they need help.
+
+:::tip Check the email address
+A typo means the invitation goes nowhere. If someone says the email never arrived, check the address under **Pending invitations** and ask them to check their junk folder.
 :::
 
-![Add user](static/add-user.png)
+## What do the roles mean?
 
-## Removing Users
-1. To remove users, simply click the triple dot icon to the right of the user, and select delete or revoke invitation.
+| Role | For |
+| --- | --- |
+| **Admin** | People who run Factory AI for your company. Admins can add, change and remove users. |
+| **User** | Everyone else who uses the app day to day. |
+
+The role list may show other roles as well. If you are not sure which one to pick, choose **User** or ask Factory AI support.
+
+To change someone's role or sites later, use the controls on their row in the list.
+
+Keep at least two admins, so one person being away does not lock you out of user management. The app will not let you delete the last admin.
+
+## What are pending invitations?
+
+These are people you have invited who have not yet set up their account.
+
+- When they accept, they move up into the list of users.
+- If the invitation was sent to the wrong address, or the person no longer needs access, open the menu on their row and click **Revoke invitation**.
+- Invitations expire if they are not accepted in time. If that happens, the person needs a new invitation. If you cannot send one, email [support@f7i.ai](mailto:support@f7i.ai).
+
+## How do I remove a user?
+
+1. Find the person in the list.
+2. Open the menu at the right of their row.
+3. Click **Delete**.
+
+Do this as soon as someone leaves your company or changes job.
+
+Next: [Where to next and how to get help](congratulations).

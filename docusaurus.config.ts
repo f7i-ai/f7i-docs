@@ -77,7 +77,9 @@ const config: Config = {
         },
         // {to: '/blog', label: 'Blog', position: 'left'},
         {
-          href: 'https://app.f7i.ai',
+          // Customers sign in at their own address, so this goes to the page
+          // that says which address to use.
+          to: '/docs/intro#quick-login',
           label: 'Sign In',
           position: 'right',
         },
