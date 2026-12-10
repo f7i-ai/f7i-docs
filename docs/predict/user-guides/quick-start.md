@@ -21,12 +21,12 @@ Open **Status** once a day. If everything is Healthy, you are done in under a mi
 
 First time? Open the invitation email and accept it first. See [Accepting your invitation](../getting-started/accept-invite). For every sign-in option, see [Logging in](../getting-started/login).
 
-Once you are in, you will see three things on every page:
+Once you are in, you will see three things:
 
 | What | Where | What it is for |
 | --- | --- | --- |
 | The menu | Left side | Move between **Dashboard**, **Assets** and **Status**. Your site name is at the top. Your own name is at the bottom. |
-| The message box | Bottom of the page | Ask the agent a question in plain words. |
+| The message box | Bottom of the main pages (Dashboard, Status and any conversation) | Ask the agent a question in plain words. Sending opens a conversation page. |
 | The page itself | Middle | Your machines, charts and alerts. |
 
 Your menu may show more items than these. That depends on what your company uses.
@@ -43,11 +43,11 @@ More detail: [Check Status and respond to alerts](resolving-issues).
 
 ## How do I open a machine?
 
-Click the machine's card on **Status**. It opens in a panel.
+Click the machine's card on **Status**. The machine opens with its sensors and charts. To look at one sensor on its own, click it in the **Sensors** list.
 
 You can also click **Search** in the menu (or press Ctrl K) and type part of the name, for example "mixer".
 
-The panel shows where the machine is, its sensors, each sensor's status word and its latest reading, for example "2.6 mm/s · 22°C".
+You will see where the machine is, its sensors, each sensor's status word and its latest reading, for example "2.64 mm/s · 22.3°C".
 
 More detail: [Find a machine](find-assets).
 
@@ -68,13 +68,12 @@ More detail: [Read the charts](analyse-data).
 
 ## How do I ask the agent?
 
-Type in the message box at the bottom of any page and send. Use plain words. For example:
+Type in the message box at the bottom of Dashboard, Status or any conversation, then send. This opens a conversation page with the answer. Use plain words. Try asking:
 
 - "Is anything wrong with Mixer 2 gearbox?"
-- "Which machines changed the most this week?"
 - "What has changed on Conveyor 4 motor over the last 30 days?"
 
-When you open a sensor, the panel also offers ready-made questions such as **Check its health** and **Explain what changed**. Click one, then send.
+A sensor also has ready-made questions such as **Check its health** and **Explain what changed**. Open the machine, then click a sensor in the **Sensors** list. If the machine fills the whole page, click the small icon next to the microphone in the message box to show the ready-made questions. **Show the chat** at the top right of the panel does the same. Click a question, then send.
 
 More detail: [Ask the agent](factory-chat).
 
@@ -82,9 +81,9 @@ More detail: [Ask the agent](factory-chat).
 
 1. **Open the alert.** Go to **Status** and find the machine under **Active Alerts**.
 2. **Look at the charts.** Did the reading climb slowly or jump? Is it still high?
-3. **Ask the agent.** On the sensor, use **Check its health** or **Explain what changed**.
+3. **Ask the agent.** Open the sensor (click it in the **Sensors** list) and use **Check its health** or **Explain what changed**. If you cannot see them, click the small icon next to the microphone in the message box.
 4. **Go and look at the machine while it is running.** Listen, look and compare it with a similar machine. Keep clear of moving parts. Isolate the machine only if you need to work near rotating parts, and follow your site's isolation procedure.
-5. **Tell the app what you found.** Use **Resolve** on the alert. This closes the alert and teaches the system.
+5. **Tell the app what you found.** Click the envelope icon (**Give feedback**) on the alert, fill in the short form, then click **Resolve**. This closes the alert and teaches the system.
 
 The sensors are wireless. There are no cables to check.
 
@@ -100,12 +99,12 @@ A gateway is the small box that collects readings from nearby sensors and sends 
 
 Readings should start again once the gateway is back online.
 
-To be told when a sensor or gateway goes offline, turn on **Platform Notifications**. Click your name at the bottom of the menu, then **Settings**. See [How will I know about an alert?](resolving-issues#how-will-i-know-about-an-alert)
+To get a message when a sensor or gateway goes offline, turn on **Platform Notifications**. Click your name at the bottom of the menu, then **Settings**. See [How will I know about an alert?](resolving-issues#how-will-i-know-about-an-alert)
 
 ## Where do I get help?
 
 - **This documentation.** In the app, click your name at the bottom of the menu, then **Documentation**.
-- **The agent.** Ask it. It knows your machines.
+- **The agent.** Try asking it about a machine's readings, health or what has changed.
 - **Factory AI support.** Email [support@f7i.ai](mailto:support@f7i.ai). Tell us the machine and what you were trying to do.
 
 Next: [Check Status and respond to alerts](resolving-issues).

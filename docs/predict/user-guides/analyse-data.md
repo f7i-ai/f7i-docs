@@ -9,6 +9,11 @@ You do not need to be a vibration specialist. You are looking for change.
 
 To see the charts, open a machine. See [Find a machine](find-assets).
 
+- The **machine view** shows a **Vibration** chart and a **Temperature** chart.
+- Click a sensor in the **Sensors** list to open the **sensor view**. It shows one combined chart called "Vibration and Temperature". Click **Open asset** to go back to the machine.
+
+The sensor view may also show a spectrum chart. That is for vibration specialists. You can ignore it for day-to-day checks.
+
 ## What do the two charts show?
 
 | Chart | What it measures | Unit |
@@ -53,7 +58,9 @@ Start wide, then narrow. Look at the last 2 months to see the trend, then zoom i
 
 ## Can the agent read the chart for me?
 
-Yes. With the machine open, click a ready-made question such as **Check its health** or **Explain what changed**. Or type your own in the message box and name the machine.
+Yes. Open the machine, then click a sensor in the **Sensors** list. Click a ready-made question such as **Check its health** or **Explain what changed**. If the machine fills the whole page, click the small icon next to the microphone in the message box to show the ready-made questions. **Show the chat** at the top right of the panel does the same.
+
+Or type your own question in the message box and name the machine. Try asking:
 
 - "Is anything wrong with Mixer 2 gearbox?"
 - "What changed on Mixer 2 gearbox in the last 30 days, and what is the likely cause?"

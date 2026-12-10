@@ -5,11 +5,11 @@ description: How to ask the Factory AI agent about your machines, use the ready-
 
 # Ask the agent
 
-The agent answers questions about your machines in plain words. It can look at the readings for you, so you do not have to click through charts to find an answer.
+The agent answers questions about your machines in plain words. Try asking it about a machine's readings, its health and what has changed.
 
 ## Where do I ask?
 
-There is a message box at the bottom of every page. Type your question and send it.
+There is a message box at the bottom of the main pages (Dashboard, Status and any conversation). Type your question and send it. Sending opens a conversation page with the answer.
 
 Name the machine in your question, so there is no doubt which one you mean.
 
@@ -25,7 +25,6 @@ Ask the way you would ask a colleague. Name the machine if you can.
 | Is one machine all right? | "Is anything wrong with Mixer 2 gearbox?" |
 | What changed? | "What has changed on Conveyor 4 motor over the last 30 days?" |
 | How urgent is it? | "How urgent is the alert on Mixer 2 gearbox, and what should I check first?" |
-| What to look at first | "Which machines should I look at first this week?" |
 
 Tips for better answers:
 
@@ -35,7 +34,11 @@ Tips for better answers:
 
 ## What are the ready-made questions on a sensor?
 
-When you open a sensor, the panel shows **Ask about this sensor** with questions already written for that sensor. Click one to put it in the message box, change it if you like, then send.
+Each sensor has questions already written for it, under **Ask about this sensor**.
+
+1. Open the machine, then click a sensor in the **Sensors** list.
+2. If the machine fills the whole page, click the small icon next to the microphone in the message box to show the ready-made questions. **Show the chat** at the top right of the panel does the same. The questions appear in a column on the left.
+3. Click one to put it in the message box, change it if you like, then send.
 
 | Card | What it asks |
 | --- | --- |
@@ -46,7 +49,7 @@ When you open a sensor, the panel shows **Ask about this sensor** with questions
 
 The last two are for sites that also use Factory AI for work orders and spare parts.
 
-When a sensor is in warning or alarm, the panel also shows a **Review** button. Click it and the agent investigates straight away: what changed, the likely cause and how urgent it is.
+When a sensor is in warning or alarm, the same column also shows a **Review** button. Click it to ask the agent to investigate what changed, the likely cause and how urgent it is.
 
 ## Can I talk instead of type?
 
@@ -68,7 +71,9 @@ Then ask your question about it, for example "What does this manual say about ge
 
 You can also type **@** in the message box to pick a document that is already stored in Factory AI for your site, if there are any.
 
-Want a manual to be on hand for your whole team? Email it to [support@f7i.ai](mailto:support@f7i.ai) with the machine name.
+Want a manual to be on hand for your whole team? Ask your Factory AI contact.
+
+Stuck? Email [support@f7i.ai](mailto:support@f7i.ai).
 
 ## Where are my past conversations?
 
@@ -76,6 +81,6 @@ They are in the menu on the left, under **Agents**.
 
 - Click a conversation to open it again and keep going.
 - Hover over one and open its menu to **Rename**, **Pin** or **Delete** it. Pinned conversations stay easy to find. Deleting cannot be undone.
-- Click **Search** (or press Ctrl K) to find a conversation by a word in it.
+- Click **Search** (or press Ctrl K) to find a conversation by a word in its name.
 
 Next: [Notes and date ranges](history).

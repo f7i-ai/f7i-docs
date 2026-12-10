@@ -21,7 +21,7 @@ Good things to note:
 ## How do I add a note?
 
 1. Open the machine. See [Find a machine](find-assets).
-2. Click **Add note** above the charts.
+2. Click **Add note** above the charts. A box opens called "Add Note".
 3. Fill in the three fields.
 4. Click **Save Note**. The note appears on the charts.
 
@@ -43,11 +43,10 @@ Use the date box above the charts.
 
 Readings start from the day the sensor was installed.
 
-You can also ask the agent:
+You can also ask the agent. Try asking:
 
-- "What happened on Mixer 2 gearbox in October?"
-- "Has this sensor alarmed before?"
-- "Compare this month with last month."
+- "What has changed on Mixer 2 gearbox over the last 30 days?"
+- "When did the vibration on Mixer 2 gearbox start to rise?"
 
 More on reading what you see: [Read the charts](analyse-data).
 

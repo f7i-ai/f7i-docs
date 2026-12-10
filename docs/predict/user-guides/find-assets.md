@@ -14,10 +14,10 @@ Pick whichever suits you.
 | You want to | Do this |
 | --- | --- |
 | Jump straight to a machine you know | Click **Search** in the menu, or press Ctrl K. Type part of the name. Pick it from the list. |
-| Ask in plain words | Type in the message box, for example "Open Mixer 2 gearbox" or "Show me the conveyor motors". |
+| Ask in plain words | Type in the message box. Try asking "Is anything wrong with Mixer 2 gearbox?" |
 | See machines with their health | Click **Status**. Use the search box, **Filters** or the area buttons, then click a card. |
 
-Search also finds past conversations and pages, not only machines.
+Search also finds pages and past conversations by name, not only machines.
 
 ## How do I browse every machine and sensor?
 
@@ -36,15 +36,18 @@ Example: to find every sensor on your mixers, type "mixer" in the search box.
 
 ## What do I see when I open a machine?
 
-The machine opens in a panel, so you keep your place on the page behind it.
+Click a machine's card to open the **machine view**. Click a sensor name to open the **sensor view** for that one sensor.
+
+The machine view shows:
 
 | Section | What it shows |
 | --- | --- |
 | Where it is | Site, then area, then machine name, across the top. |
 | **Details** | A photo of the sensor on the machine if one was taken at install, plus site, area and the number of sensors. |
-| **Sensors** | Each sensor's name, its status word and its latest reading, for example "2.6 mm/s · 22°C". |
+| **Sensors** | Each sensor's name, its status word and its latest reading, for example "2.64 mm/s · 22.3°C". Click a sensor to open it. |
 | Charts | Vibration and temperature over time. See [Read the charts](analyse-data). |
-| Ask about this sensor | Ready-made questions for the agent. See [Ask the agent](factory-chat). |
+
+The sensor view shows that sensor's details, one combined chart and an **Open asset** button to go back to the machine. It also has ready-made questions for the agent. If the view fills the whole page, click the small icon next to the microphone in the message box to show them. See [Ask the agent](factory-chat).
 
 :::tip Match the sensor to the machine
 If your sensors were numbered at install, the number in the position name matches the number written on the sensor. Use the photo to confirm you are standing at the right one.

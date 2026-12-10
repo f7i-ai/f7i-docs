@@ -19,7 +19,7 @@ The page lists everyone who has access, with their role and their sites. Below t
 
 ## How do I add a user?
 
-1. Click **Add user**.
+1. Click **Add user**. A box opens called "Invite people to your workspace".
 2. Fill in the form.
 3. Click **Add user**.
 
@@ -43,7 +43,7 @@ A typo means the invitation goes nowhere. If someone says the email never arrive
 | **Admin** | People who run Factory AI for your company. Admins can add, change and remove users. |
 | **User** | Everyone else who uses the app day to day. |
 
-The role list may show other roles as well. If you are not sure which one to pick, choose **User** or ask Factory AI support.
+The list also has **Requester** and **Viewer**. If you are not sure which one to pick, choose **User** or ask your Factory AI contact.
 
 To change someone's role or sites later, use the controls on their row in the list.
 
@@ -55,7 +55,8 @@ These are people you have invited who have not yet set up their account.
 
 - When they accept, they move up into the list of users.
 - If the invitation was sent to the wrong address, or the person no longer needs access, open the menu on their row and click **Revoke invitation**.
-- Invitations expire if they are not accepted in time. If that happens, the person needs a new invitation. If you cannot send one, email [support@f7i.ai](mailto:support@f7i.ai).
+- An invitation link stops working after 90 days, or once it has been used. If that happens, the person needs a new invitation from an admin.
+- People with a pending invitation do not get alert messages until they accept.
 
 ## How do I remove a user?
 

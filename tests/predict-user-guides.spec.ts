@@ -131,7 +131,7 @@ for (const guide of guides) {
       'Drive Status',
       'Bearing Status',
       'left hand nav',
-      'top right',
+      'avatar icon',
       'Congratulations',
       'tim@f7i.ai',
     ]) {
@@ -158,18 +158,52 @@ test('User Guides start with the quick start and end with where to get help', as
   expect([...order].sort()).toEqual(guides.map((g) => g.slug).sort());
 });
 
-test('the guides name the menu labels people see in the app', async ({page}) => {
+test('the quick start sends people to the menu pages by their real names', async ({page}) => {
   await page.goto(`${base}/quick-start`);
-  const quickStart = await article(page).innerText();
-  for (const label of ['Status', 'Assets', 'Dashboard']) {
-    expect(quickStart, `menu label ${label}`).toContain(label);
+  const text = await article(page).innerText();
+  // Each daily task names the menu item to click, as it is spelled in the app.
+  expect(text).toMatch(/Click Status in the menu/);
+  expect(text).toMatch(/Dashboard, Assets and Status/);
+  await page.goto(`${base}/find-assets`);
+  await expect(article(page)).toContainText('Click Assets in the menu');
+  await page.goto(`${base}/dashboard`);
+  await expect(article(page)).toContainText('Click Dashboard in the menu');
+});
+
+test('alerts are closed with Give feedback then Resolve, never Acknowledge', async ({page}) => {
+  for (const guide of guides) {
+    await page.goto(`${base}/${guide.slug}`);
+    const text = await article(page).innerText();
+    expect(text, `${guide.slug} has no Acknowledge step`).not.toMatch(/acknowledge/i);
+  }
+  for (const slug of ['quick-start', 'resolving-issues']) {
+    await page.goto(`${base}/${slug}`);
+    const text = await article(page).innerText();
+    expect(text, `${slug} names Give feedback`).toContain('Give feedback');
+    expect(text).toContain('Resolve');
   }
   await page.goto(`${base}/resolving-issues`);
-  await expect(article(page)).toContainText('Status');
-  await page.goto(`${base}/find-assets`);
-  await expect(article(page)).toContainText('Assets');
-  await page.goto(`${base}/dashboard`);
-  await expect(article(page)).toContainText('Dashboard');
+  await expect(article(page)).toContainText('Issue resolution feedback');
+});
+
+test('wherever the ready-made questions come up, the page says how to show them', async ({page}) => {
+  for (const slug of ['quick-start', 'resolving-issues', 'analyse-data', 'factory-chat', 'find-assets']) {
+    await page.goto(`${base}/${slug}`);
+    const text = await article(page).innerText();
+    expect(text, `${slug} points to the icon`).toMatch(/small icon next to the microphone/);
+    expect(text, `${slug} says how to reach a sensor`).toMatch(/Sensors list|sensor name/);
+  }
+});
+
+test('the message box is not promised on every page', async ({page}) => {
+  for (const guide of guides) {
+    await page.goto(`${base}/${guide.slug}`);
+    const text = await article(page).innerText();
+    expect(text, guide.slug).not.toMatch(/every page|any page/i);
+  }
+  await page.goto(`${base}/factory-chat`);
+  await expect(article(page)).toContainText('Dashboard, Status and any conversation');
+  await expect(article(page)).toContainText('opens a conversation page');
 });
 
 test('the status words match the app', async ({page}) => {

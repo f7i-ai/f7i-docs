@@ -18,12 +18,12 @@ Click **Status** in the menu.
 | Machine cards | One card per machine, with its area and its sensors. A green dot means healthy. |
 | Search and **Filters** | Narrow a long list to the machines you care about. |
 
-Click a card to open the machine in a panel with its charts.
+Click a card to open the machine with its sensors and charts. Click a sensor name to open that sensor on its own.
 
-You can also ask the agent in the message box at the bottom of the page:
+You can also type in the message box at the bottom of the page. Sending opens a conversation page. Try asking:
 
-- "Is anything in alarm right now?"
-- "Which machines should I look at first today?"
+- "Is anything in alarm or warning right now?"
+- "Is anything wrong with Mixer 2 gearbox?"
 
 :::tip
 Bookmark Status and spend a minute on it each day.
@@ -43,12 +43,12 @@ Each sensor has one status word.
 
 ## How will I know about an alert?
 
-You are told in two ways:
+- **In the app.** The machine appears under **Active Alerts** on the Status page. This is the place to trust, so check it daily.
+- **By message.** Whether you get an email or SMS depends on your own **Notification settings**. Each person sets their own.
 
-- **In the app.** The machine appears under **Active Alerts** on the Status page.
-- **By email, SMS, or both.** You choose.
+People who have been invited but have not yet accepted their invitation do not get alert messages.
 
-To choose:
+To check your settings:
 
 1. Click your name at the bottom of the menu, then **Settings**.
 2. On the **General** page, find **Notification settings**.
@@ -65,12 +65,11 @@ To choose:
 Work through these steps in order.
 
 1. **Open it.** On **Status**, find the machine under **Active Alerts** and open it. The small chart on the alert shows the recent trend.
-2. **Acknowledge it.** Click **Acknowledge** to mark that someone is looking at it.
-3. **Read the charts.** Did vibration or temperature climb slowly, or jump? Is it still high, or has it come back down? See [Read the charts](analyse-data).
-4. **Ask the agent.** Open the sensor. When a sensor is in warning or alarm, the panel shows a **Review** button that asks the agent to investigate. You can also type your own question, for example "What changed on Mixer 2 gearbox, and how urgent is it?"
-5. **Check the machine while it is running.** Listen for new noise. Look for leaks, loose guards, heat or movement. Compare it with a similar machine nearby. Keep clear of moving parts.
-6. **Decide.** Keep watching, plan a repair, or act now.
-7. **Tell the app what you found.** See the next section.
+2. **Read the charts.** Did vibration or temperature climb slowly, or jump? Is it still high, or has it come back down? See [Read the charts](analyse-data).
+3. **Ask the agent.** Open the machine, then click the sensor in the **Sensors** list. If the machine fills the whole page, click the small icon next to the microphone in the message box to show the ready-made questions. **Show the chat** at the top right of the panel does the same. When a sensor is in warning or alarm, a **Review** button also shows there. It asks the agent to investigate. You can also type your own question, for example "What changed on Mixer 2 gearbox, and how urgent is it?"
+4. **Check the machine while it is running.** Listen for new noise. Look for leaks, loose guards, heat or movement. Compare it with a similar machine nearby. Keep clear of moving parts.
+5. **Decide.** Keep watching, plan a repair, or act now.
+6. **Tell the app what you found.** See the next section.
 
 :::caution Safety first
 Observe the machine while it is running, from a safe position. Isolate it only if you need to work near rotating parts, and always follow your site's isolation procedure. The sensors are wireless, so there are no sensor cables to check or unplug.
@@ -78,7 +77,9 @@ Observe the machine while it is running, from a safe position. Isolate it only i
 
 ## How do I close an alert?
 
-Click **Resolve** on the alert. A short form opens called "Issue resolution feedback".
+On **Status**, find the alert under **Active Alerts** and click its envelope icon, labelled **Give feedback**. A short form opens called "Issue resolution feedback".
+
+When a machine has an alert, the envelope icon on the machine's own card is labelled **Resolve asset** and does the same job.
 
 | Field | What to enter |
 | --- | --- |
@@ -100,7 +101,7 @@ Found nothing wrong? Say so. Pick **No failure detected**. That answer is just a
 If a machine failed and there was no alert, tell us. This is how the alerts get better.
 
 1. On **Status**, find the machine's card.
-2. Click the **Report failure** icon on the card. A form opens called "Report undetected failure".
+2. Click the envelope icon on the card, labelled **Report failure**. A form opens called "Report undetected failure".
 3. Fill in the fields below.
 4. Click **Submit report**. Click **Cancel** to leave without sending.
 

@@ -12,7 +12,7 @@ You now know the basics of Predict. Here is how to keep it useful.
 | When | Do this | Time |
 | --- | --- | --- |
 | Every day | Open **Status**. Deal with anything under **Active Alerts**. | 1 to 5 minutes |
-| When an alert arrives | Look at the charts, ask the agent, check the machine, then **Resolve** the alert with what you found. | 10 to 30 minutes |
+| When an alert arrives | Look at the charts, ask the agent, check the machine, then resolve the alert with what you found. | 10 to 30 minutes |
 | After any repair | Add a note to the chart. | 1 minute |
 | Every week or month | Review the **Dashboard** with your team. | 10 minutes |
 
@@ -31,7 +31,7 @@ The more your team tells the app what they found, the better the alerts get.
 
 ## How do I get help?
 
-- **Ask the agent.** For anything about your machines or their readings, type your question in the message box.
+- **Ask the agent.** Try asking about a machine's readings, its health or what has changed.
 - **Read the docs.** In the app, click your name at the bottom of the menu, then **Documentation**.
 - **Email Factory AI support.** Write to [support@f7i.ai](mailto:support@f7i.ai). Include your site, the machine name, and what you expected to happen.
 
