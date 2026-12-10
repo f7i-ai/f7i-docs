@@ -1,6 +1,6 @@
 ---
 sidebar_position: 4
-description: What the vibration and temperature charts show, what to look for, how to change the dates, and how to get the agent to read a chart for you.
+description: What the vibration and temperature charts show, what to look for, how to change the dates, and how to get Mayvn to read a chart for you.
 ---
 
 # Read the charts
@@ -30,7 +30,7 @@ Use the **°C / °F** switch above the charts to change the temperature unit.
 | What you see | What it often means | What to do |
 | --- | --- | --- |
 | A flat, steady line | The machine is running as usual. | Nothing. |
-| A slow climb over days or weeks | Something is wearing or drifting. | Plan a check. Ask the agent what changed. |
+| A slow climb over days or weeks | Something is wearing or drifting. | Plan a check. Ask Mayvn what changed. |
 | A sudden step up that stays up | Something changed at that moment, such as a repair, a product change or a fault. | Find out what happened at that time. Add a note. |
 | A spike that comes straight back | Often a start, stop or one-off knock. | Usually nothing. Watch for repeats. |
 | Readings drop to near zero | The machine was probably off. | Nothing, if that matches production. |
@@ -56,7 +56,7 @@ Use the date box above the charts.
 
 Start wide, then narrow. Look at the last 2 months to see the trend, then zoom in on the week where it changed.
 
-## Can the agent read the chart for me?
+## Can Mayvn read the chart for me?
 
 Yes. Open the machine, then click a sensor in the **Sensors** list. Click a ready-made question such as **Check its health** or **Explain what changed** to put it in the message box, then send it. If the machine fills the whole page, click the small icon next to the microphone in the message box to show the ready-made questions. **Show the chat** at the top right of the panel does the same.
 
@@ -66,6 +66,6 @@ Or type your own question in the message box and name the machine. Try asking:
 - "What changed on Mixer 2 gearbox in the last 30 days, and what is the likely cause?"
 - "When did the vibration on Mixer 2 gearbox start to rise?"
 
-The agent looks at the same readings you see. Treat its answer as a second opinion and check the machine before you act.
+Mayvn looks at the same readings you see. Treat its answer as a second opinion and check the machine before you act.
 
-Next: [Ask the agent](factory-chat).
+Next: [Ask Mayvn](factory-chat).

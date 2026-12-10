@@ -47,7 +47,7 @@ The machine view shows:
 | **Sensors** | Each sensor's name, its status word and its latest reading, for example "2.64 mm/s · 22.3°C". Click a sensor to open it. |
 | Charts | Vibration and temperature over time. See [Read the charts](analyse-data). |
 
-The sensor view shows that sensor's details, one combined chart and an **Open asset** button to go back to the machine. It also has ready-made questions for the agent. If the view fills the whole page, click the small icon next to the microphone in the message box to show them. See [Ask the agent](factory-chat).
+The sensor view shows that sensor's details, one combined chart and an **Open asset** button to go back to the machine. It also has ready-made questions for Mayvn. If the view fills the whole page, click the small icon next to the microphone in the message box to show them. See [Ask Mayvn](factory-chat).
 
 :::tip Match the sensor to the machine
 If your sensors were numbered at install, the number in the position name matches the number written on the sensor. Use the photo to confirm you are standing at the right one.

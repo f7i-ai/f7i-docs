@@ -1,11 +1,11 @@
 ---
 sidebar_position: 5
-description: How to ask the Factory AI agent about your machines, use the ready-made questions on a sensor, dictate, attach a file, and find past conversations.
+description: How to ask Mayvn, the Factory AI agent, about your machines, use the ready-made questions on a sensor, dictate, attach a file, and find past conversations.
 ---
 
-# Ask the agent
+# Ask Mayvn
 
-The agent answers questions about your machines in plain words. Try asking it about a machine's readings, its health and what has changed.
+Mayvn is the Factory AI agent built into the app. It answers questions about your machines in plain words. Try asking it about a machine's readings, its health and what has changed.
 
 ## Where do I ask?
 
@@ -29,8 +29,8 @@ Ask the way you would ask a colleague. Name the machine if you can.
 Tips for better answers:
 
 - **Be specific.** Give the machine name and a time period.
-- **Ask a follow-up.** The agent remembers the conversation. "Why?" and "What should I check first?" both work.
-- **Check before you act.** The agent can be wrong. Look at the charts and the machine yourself before making a maintenance decision.
+- **Ask a follow-up.** Mayvn remembers the conversation. "Why?" and "What should I check first?" both work.
+- **Check before you act.** Mayvn can be wrong. Look at the charts and the machine yourself before making a maintenance decision.
 
 ## What are the ready-made questions on a sensor?
 
@@ -44,12 +44,12 @@ Each sensor has questions already written for it, under **Ask about this sensor*
 | --- | --- |
 | **Check its health** | Is anything wrong with this sensor? Look at its recent vibration and temperature. |
 | **Explain what changed** | What has changed over the last 30 days, and what is the likely cause? |
-| **Raise a work order** | Draft a work order based on what the sensor is showing. The agent asks you before it creates anything. |
+| **Raise a work order** | Draft a work order based on what the sensor is showing. Mayvn asks you before it creates anything. |
 | **Check the spares** | Do we have the spare parts this machine would need? |
 
 The last two are for sites that also use Factory AI for work orders and spare parts.
 
-When a sensor is in warning or alarm, the same column also shows a **Review** button. Click it to ask the agent to investigate what changed, the likely cause and how urgent it is.
+When a sensor is in warning or alarm, the same column also shows a **Review** button. Click it to ask Mayvn to investigate what changed, the likely cause and how urgent it is.
 
 ## Can I talk instead of type?
 

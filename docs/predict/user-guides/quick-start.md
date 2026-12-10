@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 sidebar_label: "Quick start: your first 15 minutes"
-description: Sign in, check your machines, open one, read its charts, ask the agent a question, and know what to do when an alert arrives.
+description: Sign in, check your machines, open one, read its charts, ask Mayvn a question, and know what to do when an alert arrives.
 ---
 
 # Quick start: your first 15 minutes with Predict
@@ -26,7 +26,7 @@ Once you are in, you will see three things:
 | What | Where | What it is for |
 | --- | --- | --- |
 | The menu | Left side | Move between **Dashboard**, **Assets** and **Status**. Your site name is at the top. Your own name is at the bottom. |
-| The message box | Bottom of the main pages (Dashboard, Status and any conversation) | Ask the agent a question in plain words. Sending opens a conversation page. |
+| The message box | Bottom of the main pages (Dashboard, Status and any conversation) | Ask Mayvn a question in plain words. Sending opens a conversation page. |
 | The page itself | Middle | Your machines, charts and alerts. |
 
 Your menu may show more items than these. That depends on what your company uses.
@@ -66,7 +66,7 @@ Readings arrive at intervals through the day, not every second. Use the date box
 
 More detail: [Read the charts](analyse-data).
 
-## How do I ask the agent?
+## How do I ask Mayvn?
 
 Type in the message box at the bottom of Dashboard, Status or any conversation, then send. This opens a conversation page with the answer. Use plain words. Try asking:
 
@@ -75,13 +75,13 @@ Type in the message box at the bottom of Dashboard, Status or any conversation, 
 
 A sensor also has ready-made questions such as **Check its health** and **Explain what changed**. Open the machine, then click a sensor in the **Sensors** list. If the machine fills the whole page, click the small icon next to the microphone in the message box to show the ready-made questions. **Show the chat** at the top right of the panel does the same. Click a question, then send.
 
-More detail: [Ask the agent](factory-chat).
+More detail: [Ask Mayvn](factory-chat).
 
 ## What do I do when an alert arrives?
 
 1. **Open the alert.** Go to **Status** and find the machine under **Active Alerts**.
 2. **Look at the charts.** Did the reading climb slowly or jump? Is it still high?
-3. **Ask the agent.** Open the sensor (click it in the **Sensors** list) and use **Check its health** or **Explain what changed**. If you cannot see them, click the small icon next to the microphone in the message box.
+3. **Ask Mayvn.** Open the sensor (click it in the **Sensors** list) and use **Check its health** or **Explain what changed**. If you cannot see them, click the small icon next to the microphone in the message box.
 4. **Go and look at the machine while it is running.** Listen, look and compare it with a similar machine. Keep clear of moving parts. Isolate the machine only if you need to work near rotating parts, and follow your site's isolation procedure.
 5. **Tell the app what you found.** Click the envelope icon (**Give feedback**) on the alert, fill in the short form, then click **Resolve**. This closes the alert and teaches the system.
 
@@ -104,7 +104,7 @@ To get a message when a sensor or gateway goes offline, turn on **Platform Notif
 ## Where do I get help?
 
 - **This documentation.** In the app, click your name at the bottom of the menu, then **Documentation**.
-- **The agent.** Try asking it about a machine's readings, health or what has changed.
+- **Mayvn.** Try asking it about a machine's readings, health or what has changed.
 - **Factory AI support.** Email [support@f7i.ai](mailto:support@f7i.ai). Tell us the machine and what you were trying to do.
 
 Next: [Check Status and respond to alerts](resolving-issues).
