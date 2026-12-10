@@ -15,7 +15,7 @@ Pick whichever suits you.
 | --- | --- |
 | Jump straight to a machine you know | Click **Search** in the menu, or press Ctrl K. Type part of the name. Pick it from the list. |
 | Ask in plain words | Type in the message box. Try asking "Is anything wrong with Mixer 2 gearbox?" |
-| See machines with their health | Click **Status**. Use the search box, **Filters** or the area buttons, then click a card. |
+| See machines with their health | Click **Status**. Use the search box, **Filters** or the area buttons, then click the arrow icon at the top right of a card. |
 
 Search also finds pages and past conversations by name, not only machines.
 
@@ -36,7 +36,7 @@ Example: to find every sensor on your mixers, type "mixer" in the search box.
 
 ## What do I see when I open a machine?
 
-Click a machine's card to open the **machine view**. Click a sensor name to open the **sensor view** for that one sensor.
+Click the arrow icon at the top right of a machine's card to open the **machine view**. Clicking the rest of the card does nothing. Click a sensor name to open the **sensor view** for that one sensor.
 
 The machine view shows:
 

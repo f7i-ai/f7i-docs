@@ -262,3 +262,12 @@ test('the Sign In link in the top bar explains which address to use', async ({pa
   const signIn = page.locator('nav.navbar a', {hasText: 'Sign In'}).first();
   await expect(signIn).toHaveAttribute('href', '/docs/intro#quick-login');
 });
+
+test('a machine opens from the arrow on its card, not the card itself', async ({page}) => {
+  for (const slug of ['quick-start', 'find-assets', 'resolving-issues']) {
+    await page.goto(`${base}/${slug}`);
+    const text = await article(page).innerText();
+    expect(text).toMatch(/arrow icon at the top right of (the machine's|a machine's|a) card/i);
+    expect(text).not.toMatch(/click (a|the machine's|a machine's) card( |\.)/i);
+  }
+});

@@ -58,7 +58,7 @@ Start wide, then narrow. Look at the last 2 months to see the trend, then zoom i
 
 ## Can the agent read the chart for me?
 
-Yes. Open the machine, then click a sensor in the **Sensors** list. Click a ready-made question such as **Check its health** or **Explain what changed**. If the machine fills the whole page, click the small icon next to the microphone in the message box to show the ready-made questions. **Show the chat** at the top right of the panel does the same.
+Yes. Open the machine, then click a sensor in the **Sensors** list. Click a ready-made question such as **Check its health** or **Explain what changed** to put it in the message box, then send it. If the machine fills the whole page, click the small icon next to the microphone in the message box to show the ready-made questions. **Show the chat** at the top right of the panel does the same.
 
 Or type your own question in the message box and name the machine. Try asking:
 
