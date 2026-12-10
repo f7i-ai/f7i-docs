@@ -18,7 +18,7 @@ Click **Status** in the menu.
 | Machine cards | One card per machine, with its area and its sensors. A green dot means healthy. |
 | Search and **Filters** | Narrow a long list to the machines you care about. |
 
-Click a card to open the machine with its sensors and charts. Click a sensor name to open that sensor on its own.
+Click the arrow icon at the top right of a card to open the machine with its sensors and charts. Click a sensor name to open that sensor on its own.
 
 You can also type in the message box at the bottom of the page. Sending opens a conversation page. Try asking:
 

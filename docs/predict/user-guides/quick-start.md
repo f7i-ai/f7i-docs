@@ -43,7 +43,7 @@ More detail: [Check Status and respond to alerts](resolving-issues).
 
 ## How do I open a machine?
 
-Click the machine's card on **Status**. The machine opens with its sensors and charts. To look at one sensor on its own, click it in the **Sensors** list.
+On **Status**, click the arrow icon at the top right of the machine's card. The machine opens with its sensors and charts. To look at one sensor on its own, click it in the **Sensors** list.
 
 You can also click **Search** in the menu (or press Ctrl K) and type part of the name, for example "mixer".
 
